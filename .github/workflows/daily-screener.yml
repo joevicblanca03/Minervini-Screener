@@ -6,7 +6,7 @@ on:
 
   schedule:
 
-    - cron: "0 23 * * 1-5"   # 7:00 AM Manila, Tue–Sat
+    - cron: "0 23 * * 1-5"   # 7:00 AM Manila, Tue-Sat
 
   workflow_dispatch:
 
@@ -26,13 +26,17 @@ jobs:
 
     timeout-minutes: 180
 
+    env:
+
+      FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+
     steps:
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
  
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
 
         with:
 
@@ -58,7 +62,7 @@ jobs:
 
           git config user.name "screener-bot"
 
-          git config user.email "screener-bot@users.noreply.github.com"
+          git config user.email screener-bot@users.noreply.github.com
 
           git add -A
 
