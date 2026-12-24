@@ -1,3 +1,3 @@
-market,index_close,regime,tt_pass,pct_above_50d,pct_above_200d,new_highs,new_lows,date
-PH,1227.8286766051062,Downtrend (below falling 200d),3,0.3013698630136986,0.2831050228310502,0,5,2026-12-24
-US,7413.33984375,"Uptrend (index > 50d > 200d, 200d rising)",336,0.3706692913385827,0.3261811023622047,115,27,2026-12-24
+market,index_close,regime,tt_pass,pct_above_50d,pct_above_200d,new_highs,new_lows,date,advancers,decliners,unchanged,n_setups_all
+PH,1227.8286766051062,Downtrend (below falling 200d),3,0.3013698630136986,0.2831050228310502,0,5,2026-12-24,98.0,68.0,53.0,2.0
+US,7430.83984375,"Uptrend (index > 50d > 200d, 200d rising)",343,0.380652772316162,0.33051513959889894,118,17,2026-12-24,3621.0,1248.0,217.0,167.0
