@@ -1,0 +1,6 @@
+indicator,value,as_of,note
+PH 1Y BVAL,,,"Update from PDS/BVAL (pds.com.ph) - optional"
+PH 10Y BVAL,,,"Update from PDS/BVAL - optional"
+BSP policy rate,,,"BSP Monetary Board"
+PH CPI YoY,,,"PSA monthly"
+PH GDP growth YoY,,,"PSA quarterly"
