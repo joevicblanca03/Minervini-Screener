@@ -1,4 +1,5 @@
 date,market,symbol,tt_pass,setup,status
+2026-12-24,US,AAPL,True,,
 2026-12-24,US,ABNB,True,VCP,Near pivot (set-up)
 2026-12-24,US,ACHC,True,VCP,Above pivot - low volume
 2026-12-24,US,ADP,True,,
@@ -23,6 +24,7 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,BBNX,True,,
 2026-12-24,US,BIIB,True,,
 2026-12-24,US,BJRI,True,VCP,Above pivot - low volume
+2026-12-24,US,BRKR,True,VCP,Near pivot (set-up)
 2026-12-24,US,BRZE,True,Power Play,Flag forming
 2026-12-24,US,BWIN,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,CCEP,True,3-Weeks Tight,Tight - watch for pivot
@@ -35,19 +37,17 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,COKE,True,,
 2026-12-24,US,CRAI,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,CRTO,True,,
-2026-12-24,US,CRWD,True,VCP,Above pivot - low volume
+2026-12-24,US,CRWD,True,VCP,Near pivot (set-up)
 2026-12-24,US,CTAS,True,VCP,Above pivot - low volume
 2026-12-24,US,CVCO,True,VCP,Near pivot (set-up)
 2026-12-24,US,CVLT,True,,
 2026-12-24,US,CWST,True,,
-2026-12-24,US,DBX,True,,
 2026-12-24,US,DLTR,True,VCP,Near pivot (set-up)
 2026-12-24,US,DOCU,True,,
 2026-12-24,US,DUOL,True,,
 2026-12-24,US,DXCM,True,VCP,Near pivot (set-up)
 2026-12-24,US,ETON,True,,
 2026-12-24,US,EWTX,True,VCP,Near pivot (set-up)
-2026-12-24,US,EXEL,True,VCP,Near pivot (set-up)
 2026-12-24,US,EXLS,True,,
 2026-12-24,US,EXPO,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,FLYW,True,,
@@ -73,9 +73,11 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,IDXX,True,,
 2026-12-24,US,ILMN,True,VCP,Near pivot (set-up)
 2026-12-24,US,IRON,True,VCP,Near pivot (set-up)
+2026-12-24,US,JJSF,True,VCP,Near pivot (set-up)
 2026-12-24,US,KNSA,True,,
 2026-12-24,US,KOD,True,,
 2026-12-24,US,KYMR,True,VCP,Near pivot (set-up)
+2026-12-24,US,LAMR,True,VCP,Near pivot (set-up)
 2026-12-24,US,LFST,True,VCP,Near pivot (set-up)
 2026-12-24,US,LIND,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,LIVN,True,,
@@ -97,7 +99,6 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,OKTA,True,VCP,Above pivot - low volume
 2026-12-24,US,ORKA,True,,
 2026-12-24,US,OSW,True,,
-2026-12-24,US,PAGP,True,VCP,Near pivot (set-up)
 2026-12-24,US,PANW,True,,
 2026-12-24,US,PCTY,True,,
 2026-12-24,US,PGNY,True,,
@@ -108,25 +109,23 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,PRCH,True,,
 2026-12-24,US,PRVA,True,VCP,Near pivot (set-up)
 2026-12-24,US,PTC,True,3-Weeks Tight,Tight - watch for pivot
-2026-12-24,US,PTGX,True,VCP,Above pivot - low volume
+2026-12-24,US,PTGX,True,VCP,Near pivot (set-up)
 2026-12-24,US,PVLA,True,,
 2026-12-24,US,PYPL,True,VCP,Above pivot - low volume
 2026-12-24,US,QLYS,True,,
 2026-12-24,US,RDWR,True,,
-2026-12-24,US,REAL,True,,
 2026-12-24,US,REGN,True,,
-2026-12-24,US,RELY,True,VCP,Above pivot - low volume
+2026-12-24,US,RELY,True,VCP,Near pivot (set-up)
 2026-12-24,US,REPL,True,Power Play,Flag forming
 2026-12-24,US,RGEN,True,VCP,Near pivot (set-up)
 2026-12-24,US,RLAY,True,,
 2026-12-24,US,ROIV,True,,
 2026-12-24,US,RPD,True,,
-2026-12-24,US,RYTM,True,,
+2026-12-24,US,RYTM,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,SAIL,True,,
 2026-12-24,US,SBLK,True,,
 2026-12-24,US,SBRA,True,,
 2026-12-24,US,SBUX,True,,
-2026-12-24,US,SEZL,True,,
 2026-12-24,US,SGRY,True,,
 2026-12-24,US,SHOP,True,VCP,Extended (>5% above pivot)
 2026-12-24,US,SIGI,True,,
@@ -141,10 +140,9 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,SYNA,True,VCP,Near pivot (set-up)
 2026-12-24,US,SYRE,True,,
 2026-12-24,US,TARS,True,VCP,Near pivot (set-up)
-2026-12-24,US,TEM,True,VCP,Near pivot (set-up)
 2026-12-24,US,TENB,True,,
 2026-12-24,US,TGTX,True,,
-2026-12-24,US,TLN,True,VCP,Above pivot - low volume
+2026-12-24,US,TLN,True,VCP,Near pivot (set-up)
 2026-12-24,US,TRMD,True,VCP,Extended (>5% above pivot)
 2026-12-24,US,TXN,True,VCP,Near pivot (set-up)
 2026-12-24,US,UFPT,True,VCP,Near pivot (set-up)
@@ -152,7 +150,7 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,VCEL,True,,
 2026-12-24,US,VERX,True,,
 2026-12-24,US,VRDN,True,,
-2026-12-24,US,VRNS,True,VCP,Above pivot - low volume
+2026-12-24,US,VRNS,True,VCP,BREAKOUT today
 2026-12-24,US,VRSK,True,VCP,Above pivot - low volume
 2026-12-24,US,VRSN,True,,
 2026-12-24,US,VTRS,True,,
@@ -165,36 +163,38 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,ZS,True,VCP,Near pivot (set-up)
 2026-12-24,US,A,True,VCP,Near pivot (set-up)
 2026-12-24,US,ABBV,True,,
+2026-12-24,US,ADT,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,AER,True,VCP,Near pivot (set-up)
 2026-12-24,US,AHR,True,,
+2026-12-24,US,AIZ,True,,
 2026-12-24,US,AJG,True,,
 2026-12-24,US,ALL,True,,
-2026-12-24,US,AMG,True,,
 2026-12-24,US,ANET,True,,
 2026-12-24,US,ANF,True,VCP,Above pivot - low volume
 2026-12-24,US,ARES,True,VCP,Above pivot - low volume
 2026-12-24,US,ARMK,True,VCP,Near pivot (set-up)
 2026-12-24,US,ATEN,True,,
+2026-12-24,US,AWK,True,,
 2026-12-24,US,AWR,True,,
 2026-12-24,US,AXTA,True,,
 2026-12-24,US,BAH,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,BAX,True,VCP,Near pivot (set-up)
 2026-12-24,US,BB,True,,
 2026-12-24,US,BCO,True,,
-2026-12-24,US,BDX,True,VCP,Near pivot (set-up)
+2026-12-24,US,BDX,True,VCP,Above pivot - low volume
 2026-12-24,US,BH,True,VCP,Near pivot (set-up)
 2026-12-24,US,BH-A,True,,
 2026-12-24,US,BILL,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,BIP,True,VCP,Above pivot - low volume
-2026-12-24,US,BMI,True,VCP,Above pivot - low volume
-2026-12-24,US,BOX,True,,
+2026-12-24,US,BMI,True,VCP,Near pivot (set-up)
+2026-12-24,US,BOX,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,BR,True,,
-2026-12-24,US,BRO,True,3-Weeks Tight,Tight - watch for pivot
-2026-12-24,US,CACI,True,3-Weeks Tight,Tight - watch for pivot
+2026-12-24,US,BRO,True,,
+2026-12-24,US,CACI,True,,
 2026-12-24,US,CAH,True,,
 2026-12-24,US,CCK,True,,
 2026-12-24,US,CHD,True,3-Weeks Tight,Tight - watch for pivot
-2026-12-24,US,CLF,True,VCP,Above pivot - low volume
+2026-12-24,US,CLF,True,VCP,Extended (>5% above pivot)
 2026-12-24,US,CMG,True,,
 2026-12-24,US,CNK,True,,
 2026-12-24,US,COLD,True,VCP,Above pivot - low volume
@@ -238,13 +238,13 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,HMC,True,VCP,Near pivot (set-up)
 2026-12-24,US,HNGE,True,,
 2026-12-24,US,HNI,True,,
-2026-12-24,US,HPQ,True,VCP,Above pivot - low volume
-2026-12-24,US,HR,True,VCP,Near pivot (set-up)
+2026-12-24,US,HPQ,True,VCP,Extended (>5% above pivot)
+2026-12-24,US,HR,True,VCP,Above pivot - low volume
 2026-12-24,US,HRI,True,VCP,Above pivot - low volume
 2026-12-24,US,HUM,True,VCP,Near pivot (set-up)
 2026-12-24,US,IBM,True,VCP,Near pivot (set-up)
 2026-12-24,US,IBN,True,3-Weeks Tight,Tight - watch for pivot
-2026-12-24,US,IBTA,True,VCP,Above pivot - low volume
+2026-12-24,US,IBTA,True,VCP,Near pivot (set-up)
 2026-12-24,US,IMAX,True,VCP,Near pivot (set-up)
 2026-12-24,US,INSW,True,VCP,Extended (>5% above pivot)
 2026-12-24,US,IOT,True,VCP,Near pivot (set-up)
@@ -257,7 +257,7 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,LH,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,LION,True,VCP,Near pivot (set-up)
 2026-12-24,US,LNG,True,VCP,Near pivot (set-up)
-2026-12-24,US,LOAR,True,VCP,Above pivot - low volume
+2026-12-24,US,LOAR,True,VCP,Near pivot (set-up)
 2026-12-24,US,LPG,True,VCP,Above pivot - low volume
 2026-12-24,US,LTC,True,VCP,Above pivot - low volume
 2026-12-24,US,LYV,True,,
@@ -271,6 +271,7 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,MSGE,True,VCP,Near pivot (set-up)
 2026-12-24,US,MSGK,True,,
 2026-12-24,US,MSI,True,,
+2026-12-24,US,MTD,True,,
 2026-12-24,US,NATL,True,,
 2026-12-24,US,NET,True,,
 2026-12-24,US,NUE,True,VCP,Above pivot - low volume
@@ -285,20 +286,20 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,PCOR,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,PD,True,VCP,Near pivot (set-up)
 2026-12-24,US,PFGC,True,VCP,Near pivot (set-up)
-2026-12-24,US,PG,True,3-Weeks Tight,Tight - watch for pivot
-2026-12-24,US,PRG,True,VCP,Above pivot - low volume
+2026-12-24,US,PG,True,,
+2026-12-24,US,PRG,True,VCP,Near pivot (set-up)
 2026-12-24,US,PRGO,True,,
 2026-12-24,US,PSA,True,3-Weeks Tight,Tight - watch for pivot
-2026-12-24,US,R,True,VCP,Near pivot (set-up)
 2026-12-24,US,RACE,True,VCP,Above pivot - low volume
 2026-12-24,US,RAL,True,,
 2026-12-24,US,RBRK,True,VCP,Extended (>5% above pivot)
 2026-12-24,US,RSKD,True,VCP,Near pivot (set-up)
 2026-12-24,US,RVTY,True,VCP,Above pivot - low volume
-2026-12-24,US,RXO,True,,
+2026-12-24,US,RXO,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,RYAN,True,,
 2026-12-24,US,S,True,,
 2026-12-24,US,SG,True,,
+2026-12-24,US,SJM,True,,
 2026-12-24,US,SKY,True,,
 2026-12-24,US,SMA,True,,
 2026-12-24,US,SN,True,,
@@ -307,6 +308,7 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,SPGI,True,VCP,Above pivot - low volume
 2026-12-24,US,SPNT,True,VCP,Extended (>5% above pivot)
 2026-12-24,US,SPOT,True,,
+2026-12-24,US,STE,True,3-Weeks Tight,Tight - watch for pivot
 2026-12-24,US,STNG,True,VCP,Above pivot - low volume
 2026-12-24,US,SXT,True,VCP,Near pivot (set-up)
 2026-12-24,US,TAC,True,,
@@ -328,7 +330,6 @@ date,market,symbol,tt_pass,setup,status
 2026-12-24,US,VAC,True,VCP,Near pivot (set-up)
 2026-12-24,US,VIA,True,VCP,Near pivot (set-up)
 2026-12-24,US,VIK,True,VCP,Near pivot (set-up)
-2026-12-24,US,VLO,True,VCP,Extended (>5% above pivot)
 2026-12-24,US,VLTO,True,,
 2026-12-24,US,VNT,True,,
 2026-12-24,US,VSTS,True,,
