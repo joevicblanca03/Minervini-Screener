@@ -163,6 +163,7 @@ AMAL,Amalgamated Financial Corp. - Common Stock,,
 AMAN,Amanat Acquisition Corp - Class A Ordinary Shares,,
 AMAT,"Applied Materials, Inc. - Common Stock",Information Technology,Semiconductor Materials & Equipment
 AMBA,"Ambarella, Inc. - Ordinary Shares",,
+AMBX,"Ambros Therapeutics, Inc.  - Common Stock",,
 AMCI,AMC Robotics Corporation - Common Stock,,
 AMCX,AMC Global Media Inc. - Class A Common Stock,,
 AMD,"Advanced Micro Devices, Inc. - Common Stock",Information Technology,Semiconductors
@@ -929,6 +930,7 @@ EH,EHang Holdings Limited - ADS,,
 EHGO,Eshallgo International Inc - Class A Ordinary Shares,,
 EHLD,Euroholdings Ltd. - Common Stock,,
 EHTH,"eHealth, Inc. - Common Stock",,
+EIGQ,"EigenQ Holdings, Inc. - Common Stock",,
 EIKN,"Eikon Therapeutics, Inc. - Common Stock",,
 EJH,E-Home Household Service Holdings Limited - Ordinary shares,,
 ELAB,PMGC Holdings Inc. - Common Stock,,
@@ -1034,7 +1036,6 @@ FBGL,FBS Global Limited - Ordinary Shares,,
 FBIO,"Fortress Biotech, Inc. - Common Stock",,
 FBIZ,"First Business Financial Services, Inc. - Common Stock",,
 FBLA,"FB Bancorp, Inc. - Common Stock",,
-FBLG,"FibroBiologics, Inc. - Common Stock",,
 FBLL,Football Manager SPAC Inc. - Class A ordinary shares,,
 FBNC,First Bancorp - Common Stock,Financials,Regional Banks
 FBYD,"Falcon's Beyond Global, Inc. - Class A Common Stock",,
@@ -1236,6 +1237,7 @@ GLOO,"Gloo Holdings, Inc. - Common Stock",,
 GLPI,"Gaming and Leisure Properties, Inc. - Common Stock",Real Estate,Other Specialized REITs
 GLRE,"Greenlight Reinsurance, Ltd. - Class A Ordinary Shares",,
 GLSI,"Greenwich LifeSciences, Inc. - Common stock",,
+GLTK,GlobalTech Corporation - Common Stock,,
 GLUE,"Monte Rosa Therapeutics, Inc. - Common Stock",,
 GLXG,Galaxy Payroll Group Limited - Class A Ordinary Shares,,
 GLXY,Galaxy Digital Inc. - Class A common stock,,
@@ -1366,7 +1368,6 @@ HOOD,"Robinhood Markets, Inc. - Class A Common Stock",Financials,Investment Bank
 HOPE,"Hope Bancorp, Inc. - Common Stock",Financials,Regional Banks
 HOUR,"Hour Loop, Inc. - common stock",,
 HOVR,New Horizon Aircraft Ltd. - Class A Ordinary Shares,,
-HOWL,"Werewolf Therapeutics, Inc. - Common Stock",,
 HPAI,Helport AI Limited - Ordinary Shares,,
 HPK,"HighPeak Energy, Inc. - Common Stock",,
 HQ,Horizon Quantum Holdings Ltd. - Class A Ordinary Shares,,
@@ -1382,9 +1383,9 @@ HSDT,Solana Company - Class A Common Stock,,
 HSIC,"Henry Schein, Inc. - Common Stock",Health Care,Health Care Distributors
 HST,"Host Hotels & Resorts, Inc. - Common Stock",Real Estate,Hotel & Resort REITs
 HSTM,"HealthStream, Inc. - Common Stock",Health Care,Health Care Technology
-HTCO,High-Trend International Group - Class A Ordinary Shares,,
 HTCR,"Heartcore Enterprises, Inc. - Common Stock",,
 HTFL,"Heartflow, Inc. - Common Stock",,
+HTI,High-Trend International Group - Class A Ordinary Shares,,
 HTLD,"Heartland Express, Inc. - Common Stock",Industrials,Cargo Ground Transportation
 HTLM,HomesToLife Ltd - Ordinary Shares,,
 HTO,H2O America  - Common Stock,Utilities,Water Utilities
@@ -2657,7 +2658,7 @@ SKYQ,Sky Quarry Inc. - Common Stock,,
 SKYW,"SkyWest, Inc. - Common Stock",Industrials,Passenger Airlines
 SKYX,SKYX Platforms Corp. - Common Stock,,
 SLAB,"Silicon Laboratories, Inc. - Common Stock",Information Technology,Semiconductors
-SLBT,SL Science Holding Limited - Ordinary Shares,,
+SLBT,SL Science Holding Limited - Class A Ordinary Shares,,
 SLDB,Solid Biosciences Inc. - Common Stock,,
 SLDE,"Slide Insurance Holdings, Inc. - Common Stock",,
 SLDP,"Solid Power, Inc. - Class A Common Stock",,
@@ -2680,7 +2681,6 @@ SMMT,Summit Therapeutics Inc.  - Common Stock,,
 SMPL,The Simply Good Foods Company - Common Stock,Consumer Staples,Packaged Foods & Meats
 SMSI,"Smith Micro Software, Inc. - Common Stock",,
 SMTC,Semtech Corporation - Common Stock,Information Technology,Semiconductors
-SMTI,Sanara MedTech Inc. - Common Stock,,
 SMTK,"SmartKem, Inc. - Common Stock",,
 SMX,SMX (Security Matters) Public Limited Company - Ordinary Shares,,
 SMXT,Solarmax Technology Inc. - Common Stock,,
@@ -2781,7 +2781,6 @@ SUPN,"Supernus, Inc. - Common Stock",Health Care,Pharmaceuticals
 SUPX,SuperX AI Technology Limited - Ordinary Shares,,
 SURG,"SurgePays, Inc. - Common Stock",,
 SVA,"Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)",,
-SVAQ,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,,
 SVC,Service Properties Trust - Common Shares of Beneficial Interest,,
 SVCC,Stellar V Capital Corp. - Class A Ordinary Shares,,
 SVCO,"Silvaco Group, Inc. - Common Stock",,
@@ -3049,7 +3048,6 @@ VRCA,Verrica Pharmaceuticals Inc. - Common Stock,,
 VRDN,"Viridian Therapeutics, Inc.  - Common Stock",,
 VREX,Varex Imaging Corporation - Common Stock,,
 VRM,"Vroom, Inc. - Common Stock",,
-VRNS,"Varonis Systems, Inc. - Common Stock",,
 VRRM,Verra Mobility Corporation - Class A Common Stock,Industrials,Data Processing & Outsourced Services
 VRSA,Versa Bancorp - Common Stock,,
 VRSK,"Verisk Analytics, Inc. - Common Stock",Industrials,Research & Consulting Services
@@ -4349,6 +4347,7 @@ KB,KB Financial Group Inc,,
 KBDC,"Kayne Anderson BDC, Inc. Common Stock",,
 KBH,KB Home Common Stock,Consumer Discretionary,Homebuilding
 KBR,"KBR, Inc. Common Stock",,
+KBR-V,"KBR, Inc. Common Stock When-Issued",,
 KD,"Kyndryl Holdings, Inc. Common Stock",Information Technology,IT Consulting & Other Services
 KEN,Kenon Holdings Ltd. Ordinary Shares,,
 KEP,Korea Electric Power Corporation Common Stock,,
@@ -5282,6 +5281,7 @@ TXT,Textron Inc. Common Stock,Industrials,Aerospace & Defense
 TY,Tri Continental Corporation Common Stock,,
 TYG,Tortoise Energy Infrastructure Corporation Common Stock,,
 TYL,"Tyler Technologies, Inc. Common Stock",Information Technology,Application Software
+TZIC-V,"Trinzic, Inc. Common Stock When-Issued",,
 UA,"Under Armour, Inc. Class C Common Stock",Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
 UAA,"Under Armour, Inc. Class A Common Stock",Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
 UAVS,"AgEagle Aerial Systems, Inc. Common Stock",,

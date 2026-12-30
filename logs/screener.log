@@ -196,3 +196,53 @@
 2026-12-29 00:49:01,106 INFO FRED DGS30 missing - using Yahoo ^TYX
 2026-12-29 00:49:01,106 INFO Macro: 5/18 FRED series available (no FRED_API_KEY set)
 2026-12-29 00:49:10,243 INFO Done -> output/Minervini_Screener_LATEST.xlsx
+2026-12-29 23:26:41,101 INFO ===== US =====
+2026-12-29 23:27:42,360 WARNING Nasdaq sector lookup failed: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+2026-12-29 23:27:42,368 INFO US universe (all): 5480 symbols
+2026-12-29 23:27:42,546 INFO Failed to create TzCache, reason: Error creating TzCache folder: '/home/runner/.cache/py-yfinance' reason: [Errno 17] File exists: '/home/runner/.cache/py-yfinance'. TzCache will not be used. Tip: You can direct cache to use a different location with 'set_tz_cache_location(mylocation)'
+2026-12-29 23:31:12,693 ERROR $KBR-V: No data found, symbol may be delisted
+2026-12-29 23:31:21,474 ERROR $IBN: possibly delisted; no price data found  (period=2y)
+2026-12-29 23:31:21,835 ERROR 
+2 Failed downloads:
+2026-12-29 23:31:21,835 ERROR ['KBR-V']: No data found, symbol may be delisted
+2026-12-29 23:31:21,836 ERROR ['IBN']: possibly delisted; no price data found  (period=2y)
+2026-12-29 23:32:12,394 ERROR Failed to get ticker 'RFI' reason: Failed to perform, curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-12-29 23:32:31,451 ERROR $TZIC-V: No data found, symbol may be delisted
+2026-12-29 23:32:33,749 ERROR 
+1 Failed download:
+2026-12-29 23:32:33,749 ERROR ['TZIC-V']: No data found, symbol may be delisted
+2026-12-29 23:32:39,962 INFO US prices: 5477/5480 symbols downloaded
+2026-12-29 23:32:41,203 INFO US prices: 1/1 symbols downloaded
+2026-12-29 23:33:03,303 INFO US: 5082 screened, 338 Trend Template passers, 60 set-ups
+2026-12-29 23:33:03,303 INFO ===== PH =====
+2026-12-29 23:39:25,542 INFO PH prices: 270/284 symbols downloaded
+2026-12-29 23:39:26,876 INFO US prices: 2/2 symbols downloaded
+2026-12-29 23:39:38,108 INFO US prices: 2/2 symbols downloaded
+2026-12-29 23:39:59,318 INFO US prices: 2/2 symbols downloaded
+2026-12-29 23:40:29,363 INFO Using equal-weighted PH universe as PSEi proxy
+2026-12-29 23:42:53,583 INFO PH: 219 screened, 3 Trend Template passers, 1 set-ups
+2026-12-29 23:46:06,061 WARNING FRED DGS3MO failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-29 23:49:18,452 WARNING FRED DGS2 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-29 23:52:31,069 WARNING FRED DGS5 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-29 23:55:43,434 WARNING FRED DGS10 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-29 23:58:55,986 WARNING FRED DGS30 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:02:08,491 WARNING FRED T10Y2Y failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:05:20,868 WARNING FRED T10Y3M failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:08:33,140 WARNING FRED DFII10 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:11:45,590 WARNING FRED T10YIE failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:14:58,083 WARNING FRED BAMLH0A0HYM2 failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:18:10,529 WARNING FRED BAMLC0A4CBBB failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:21:22,917 WARNING FRED DFF failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:24:35,323 WARNING FRED CPIAUCSL failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:27:47,675 WARNING FRED PCEPILFE failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:31:00,148 WARNING FRED UNRATE failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:34:12,651 WARNING FRED SAHMREALTIME failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:37:25,205 WARNING FRED NFCI failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:40:37,796 WARNING FRED ICSA failed: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60)
+2026-12-30 00:40:39,502 INFO US prices: 13/13 symbols downloaded
+2026-12-30 00:40:39,502 INFO FRED DGS3MO missing - using Yahoo ^IRX
+2026-12-30 00:40:39,503 INFO FRED DGS5 missing - using Yahoo ^FVX
+2026-12-30 00:40:39,503 INFO FRED DGS10 missing - using Yahoo ^TNX
+2026-12-30 00:40:39,503 INFO FRED DGS30 missing - using Yahoo ^TYX
+2026-12-30 00:40:39,503 INFO Macro: 5/18 FRED series available (no FRED_API_KEY set)
+2026-12-30 00:40:47,263 INFO Done -> output/Minervini_Screener_LATEST.xlsx
